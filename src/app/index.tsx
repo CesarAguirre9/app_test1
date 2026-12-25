@@ -15,8 +15,8 @@ export default function Index() {
     <SafeAreaView style={styles.screen}>
       <Stack.Screen options={{ headerShown: false }} />
       <ScrollView contentContainerStyle={styles.content}>
-        <Text style={styles.brand}>Ya pero eres o no eres</Text>
-        <Text style={styles.headline}>Get it out of your head.</Text>
+        <Text style={styles.brand}> Pero ... </Text>
+        <Text style={styles.headline}>¿Eres o no eres?</Text>
         <Text style={styles.sub}>
           A simple list for the things you don't want to forget.
         </Text>
