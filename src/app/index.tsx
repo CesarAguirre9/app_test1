@@ -3,9 +3,9 @@ import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 const features = [
-  { icon: "⚡", title: "Quick to add", body: "Jot something down in seconds." },
-  { icon: "✅", title: "Easy to clear", body: "Tap an item when you're done." },
-  { icon: "🎯", title: "Stay focused", body: "One simple list, no clutter." },
+  { icon: "🥥", title: "El Tio Juanchi", body: "Bola bolita, cococo" },
+  { icon: "🐷", title: "Smash", body: "Prosor prosor 322" },
+  { icon: "🤖", title: "Robotin", body: "Bota tu Gaaaaa." },
 ];
 
 export default function Index() {
@@ -18,7 +18,7 @@ export default function Index() {
         <Text style={styles.brand}> Pero ... </Text>
         <Text style={styles.headline}>¿Eres o no eres?</Text>
         <Text style={styles.sub}>
-          A simple list for the things you don't want to forget.
+          Los mejores creadores de contenido del Peru
         </Text>
 
         {features.map((f) => (
@@ -36,7 +36,7 @@ export default function Index() {
         onPress={() => router.push("/list")}
         style={({ pressed }) => [styles.button, pressed && { opacity: 0.8 }]}
       >
-        <Text style={styles.buttonText}>Get started</Text>
+        <Text style={styles.buttonText}>Fotos</Text>
       </Pressable>
     </SafeAreaView>
   );
